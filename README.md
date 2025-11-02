@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Smart Manufacturing Monitoring & Analytics System (SMMAS)
 
 Monorepo with Spring Boot backend and placeholder frontend.
@@ -21,6 +21,5 @@ Monorepo with Spring Boot backend and placeholder frontend.
 - POST /api/auth/login
 
 JWT: Bearer token in Authorization header.
-=======
-# SMMAS-Smart-Manufacturing-Monitoring-and-Analytics-System
->>>>>>> c19caa17f9bf8494d60fbbfcb734ce90809c6b11
+
+
