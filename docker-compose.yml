@@ -1,0 +1,26 @@
+version: '3.9'
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: smmas
+      POSTGRES_USER: smmas
+      POSTGRES_PASSWORD: smmas
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+  backend:
+    build: ./backend
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/smmas
+      SPRING_DATASOURCE_USERNAME: smmas
+      SPRING_DATASOURCE_PASSWORD: smmas
+      JWT_SECRET: change_me_secret
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+    restart: unless-stopped
+volumes:
+  db_data:
